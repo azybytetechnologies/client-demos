@@ -2,6 +2,8 @@ import { RestaurantDemo } from "@/components/RestaurantDemo";
 import { PropertyDemo } from "@/components/PropertyDemo";
 import { GymDemo } from "@/components/GymDemo";
 import { CafeDemo } from "@/components/CafeDemo";
+import { FurnitureDemo } from "@/components/FurnitureDemo";
+
 export const demoRegistry = {
   restaurant: {
     title: "Luxury Restaurant Landing Page",
@@ -24,4 +26,10 @@ export const demoRegistry = {
   description: "Cafe website",
   component: CafeDemo,
 },
+  furniture: {
+  title: "Furniture",
+  description: "Furniture Ecommerce website",
+  component: FurnitureDemo,
+},
+
 };

@@ -3,12 +3,16 @@ import { PropertyDemo } from "@/components/PropertyDemo";
 import { RestaurantDemo } from "@/components/RestaurantDemo";
 import { CafeDemo } from "@/components/CafeDemo";
 import { FurnitureDemo } from "@/components/FurnitureDemo";
+import { WeddingDemo } from "@/components/WeddingDemo";
+
 
 const demos = {
   property: PropertyDemo,
   restaurant: RestaurantDemo,
   cafe: CafeDemo,
-  furniture: FurnitureDemo
+  furniture: FurnitureDemo,
+  wedding:WeddingDemo
+
 };
 
 export default async function Page({

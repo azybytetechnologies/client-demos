@@ -3,6 +3,7 @@ import { PropertyDemo } from "@/components/PropertyDemo";
 import { GymDemo } from "@/components/GymDemo";
 import { CafeDemo } from "@/components/CafeDemo";
 import { FurnitureDemo } from "@/components/FurnitureDemo";
+import { WeddingDemo } from "@/components/WeddingDemo";
 
 export const demoRegistry = {
   restaurant: {
@@ -30,6 +31,11 @@ export const demoRegistry = {
   title: "Furniture",
   description: "Furniture Ecommerce website",
   component: FurnitureDemo,
+},
+  wedding: {
+  title: "Wedding Invitation",
+  description: "Wedding Invitation website",
+  component: WeddingDemo,
 },
 
 };
